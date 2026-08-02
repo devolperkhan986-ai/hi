@@ -1,0 +1,6 @@
+{
+  "warpCommand": "/warp afk",
+  "jumpInterval": 30000,
+  "rotateInterval": 20000,
+  "reconnectDelay": 5000
+}
